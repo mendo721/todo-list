@@ -1,0 +1,6 @@
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Node (si en el futuro usas npm)
+node_modules/
